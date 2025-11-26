@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barbearia Duar7e</title>
+
+    <style>
+        :root {
+            --preto: #111111;
+            --preto2: #222222;
+            --bege: #f2e9d8;
+            --dourado-escuro: #b88a28;
+        }
+
+        body {
+            margin: 0;
+            font-family: "Georgia", serif;
+            background: var(--bege);
+            color: var(--preto);
+        }
+
+        header {
+            background: var(--bege);
+            padding: 30px 20px;
+            text-align: center;
+            border-bottom: 3px solid var(--preto);
+        }
+
+        header img {
+            width: 180px;
+            margin-bottom: 10px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            background: var(--preto);
+            padding: 15px;
+            border-bottom: 4px solid var(--dourado-escuro);
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        nav a {
+            color: var(--bege);
+            text-decoration: none;
+            font-weight: bold;
+            cursor: pointer;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            color: var(--dourado-escuro);
+        }
+
+        section {
+            padding: 40px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        h2 {
+            border-left: 5px solid var(--preto);
+            padding-left: 10px;
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        .tabela-precos {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            background: #fff9f0;
+        }
+
+        .tabela-precos th, .tabela-precos td {
+            padding: 14px;
+            border: 1px solid var(--preto2);
+        }
+
+        .tabela-precos th {
+            background: var(--preto);
+            color: var(--bege);
+            font-size: 18px;
+        }
+
+        button {
+            background: var(--preto);
+            color: var(--bege);
+            padding: 12px 25px;
+            border: none;
+            cursor: pointer;
+            font-size: 17px;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background: var(--dourado-escuro);
+        }
+
+        footer {
+            background: var(--preto);
+            padding: 20px;
+            text-align: center;
+            color: var(--bege);
+            margin-top: 50px;
+            border-top: 4px solid var(--dourado-escuro);
+        }
+    </style>
+
+    <script>
+        function navegar(secao) {
+            document.getElementById(secao).scrollIntoView({ behavior: 'smooth' });
+        }
+    </script>
+</head>
+
+<body>
+
+    <header>
+        <img src="logo.jpeg" alt="Logo da Barbearia Duar7e">
+        <h1></h1>
+        <p>Tradicional • Elegante • Autêntica</p>
+    </header>
+
+    <nav>
+        <a onclick="navegar('precos')">Preços</a>
+        <a onclick="navegar('contato')">Contato</a>
+        <a onclick="navegar('info')">Informações</a>
+        <a onclick="navegar('pagamento')">Pagamento</a>
+        <a onclick="navegar('wifi')">Wi-Fi</a>
+    </nav>
+
+    <section id="precos">
+        <h2>💈 Tabela de Preços</h2>
+        <table class="tabela-precos">
+            <tr><th>Serviço</th><th>Preço</th></tr>
+            <tr><td>Corte</td><td>R$ 30,00</td></tr>
+            <tr><td>Corte Máquina</td><td>R$ 20,00</td></tr>
+            <tr><td>Barba</td><td>R$ 25,00</td></tr>
+            <tr><td>Sobrancelha Navalha</td><td>R$ 10,00</td></tr>
+            <tr><td>Bigode</td><td>R$ 15,00</td></tr>
+            <tr><td>Pigmentação</td><td>R$ 25,00</td></tr>
+            <tr><td>Pigmentação Colorida</td><td>R$ 60,00</td></tr>
+            <tr><td>Luzes/Reflexo</td><td>R$ 50,00</td></tr>
+            <tr><td>Platinado</td><td>R$ 80,00</td></tr>
+            <tr><td>Botox</td><td>R$ 60,00</td></tr>
+            <tr><td>Pezinho</td><td>R$ 10,00</td></tr>
+            <tr><td>Relaxamento</td><td>R$ 25,00</td></tr>
+            <tr><td>Hidratação/Finalização</td><td>R$ 15,00</td></tr>
+        </table>
+    </section>
+
+    <section id="contato">
+        <h2>📞 Contato</h2>
+        <p><strong>WhatsApp:</strong> (31) 9 9502-2198</p>
+        <p><strong>Endereço:</strong> Rua São Vicente, nº263, Vila Cristina</p>
+        <button onclick="window.location.href='https://wa.link/tymkpt'">Falar pelo WhatsApp</button>
+    </section>
+
+    <section id="info">
+        <h2>ℹ️ Informações</h2>
+        <p>• Atendimento de terça a sábado</p>
+        <p>• Horário: 09:00 às 20:00</p>
+    </section>
+
+    <section id="pagamento">
+        <h2>💳 Formas de Pagamento</h2>
+        <p>✔️ Dinheiro</p>
+        <p>✔️ Pix: (31)99502-2198</p>
+        <p>✔️ Cartões de crédito e débito</p>
+    </section>
+
+    <section id="qrcode" style="text-align:center; margin-top:40px;">
+        <h2 style="border-left:5px solid #111; padding-left:10px; font-size:28px; color:#111; font-family:Georgia, serif;">📲 Pagamento via QR Code</h2>
+        <div style="background:#fff9f0; padding:25px; display:inline-block; border:3px solid #111; border-radius:10px; box-shadow:0 0 10px rgba(0,0,0,0.2);">
+            <img src="pixnovo.jpeg" alt="QR Code de Pagamento" style="width:250px; filter: grayscale(100%) contrast(150%);">
+        </div>
+        <p style="margin-top:15px; font-size:18px; color:#111;">Aponte a câmera do celular para pagar via PIX.</p>
+    </section>
+
+    <section id="wifi">
+        <h2>📶 Wi-Fi Grátis</h2>
+        <p><strong>Rede:</strong> WR DUAR7E BARBEARIA 
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            8X</p>
+        <p><strong>Senha:</strong> Gc014023</p>
+
+        <div style="text-align:center; margin-top:30px;">
+            <h3 style="border-left:5px solid #111; padding-left:10px; font-size:24px;">📲 QR Code do Wi‑Fi</h3>
+            <div style="background:#fff9f0; padding:25px; display:inline-block; border:3px solid #111; border-radius:10px; box-shadow:0 0 10px rgba(0,0,0,0.2);">
+                <img src="wi-fi.jpeg" alt="QR Code do Wi-Fi" style="width:220px; filter: grayscale(100%) contrast(150%);">
+            </div>
+            <p style="margin-top:15px; font-size:18px; color:#111;">Aponte a câmera para conectar automaticamente.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 Barbearia Duar7e — Todos os direitos reservados</p>
+    </footer>
+
+</body>
+</html>
